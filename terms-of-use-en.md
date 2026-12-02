@@ -21,7 +21,7 @@ Sleeply offers an optional Premium subscription that unlocks additional features
 
 ### 3.1 Billing
 - Payment is charged to your Apple ID account at confirmation of purchase.
-- Available subscription periods: monthly and yearly. Prices are shown in the App before purchase and are subject to change.
+- Available subscription periods: one month, six months, and one year. Prices are shown in the App before purchase and are subject to change.
 - Subscriptions automatically renew unless auto-renew is turned off at least 24 hours before the end of the current period.
 
 ### 3.2 Auto-renewal
